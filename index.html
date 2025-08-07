@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+  .big{
+    background-image: url(https://bootstrapmade.com/content/demo/Tour/assets/img/travel/showcase-8.webp);
+  }
+  .p:hover{
+    color: rgb(0, 149, 255);
+  }
+</style>
+<body>
+    <div class="big">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Gallery</a>
+              </li><li class="nav-item">
+                <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Blog</a>
+              </li><li class="nav-item">
+                <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+  <br><br><br><br><br><br><br>
+    <div class="container">
+      <div class="row">
+        <div class="col">
+          <h1 style="font-size: 80px;color: white;">Discover Your Perfect Journey</h1><br>
+          <p style="color: white;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor <br> incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud <br> exercitation.</p>
+          <button type="button" class="btn btn-primary">START EXPLORING</button>
+          <button type="button" class="btn btn-outline-primary">BROWSE TOURS</button>
+        </div>
+        <div class="col">
+          <div class="card" style="background-color: black;">
+            <center>
+              <h1 style="color: white;">Plan Your Adventure</h1><br><br>
+              <form action="">
+                <div class="btn-group" style="width: 400px;">
+                  <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                    Chose Your Destination
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><button class="dropdown-item" type="button">Action</button></li>
+                    <li><button class="dropdown-item" type="button">Another action</button></li>
+                    <li><button class="dropdown-item" type="button">Something else here</button></li>
+                  </ul>
+                </div><br><br>
+                <input type="date" style="width: 200px;">
+                <input type="date" style="width: 200px;"><br><br>
+                <div class="btn-group" style="width: 200px;">
+                  <button class="btn btn-secondary btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    1 Adult
+                  </button>
+                  <ul class="dropdown-menu">
+                    2 Adult <br>
+                    3 Adult <br>
+                    4 Adult
+                  </ul>
+                </div>
+                <div class="btn-group" style="width:200px;">
+                  <button class="btn btn-secondary btn-sm" type="button">
+                    No Children
+                  </button>
+                  <button type="button" class="btn btn-sm btn-secondary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
+                    <span class="visually-hidden">Toggle Dropdown</span>
+                  </button>
+                  <ul class="dropdown-menu">
+                    1 Child <br>
+                    2 Child <br>
+                    3 Child 
+                  </ul>
+                </div><br><br>
+                <div class="btn-group" style="width: 400px;">
+                  <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                    Select tour type
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><button class="dropdown-item" type="button">Action</button></li>
+                    <li><button class="dropdown-item" type="button">Another action</button></li>
+                    <li><button class="dropdown-item" type="button">Something else here</button></li>
+                  </ul>
+                </div>
+              </form><br><br><br>
+              <button type="button" class="btn btn-primary">Find Your Perfect Trip</button>
+              <br><br>
+            </center>
+          </div>
+        </div>
+      </div>
+    </div><br><br><br><br><br><br><br>
+  </div><br><br><br>
+  <div class="container">
+    <div class="row">
+      <div class="col-md">
+        <h1>Explore the World with Confidence</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor <br> incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis <br> nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat <br> nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui <br> officia deserunt mollit anim id est laborum.</p>
+      </div> 
+      <div class="col-md">
+        <img class="img-fluid" src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/showcase-8.webp" alt="">
+      </div>
+    </div>
+  </div><br><br><br>
+  <div class="container">
+    <div class="row">
+      <center>
+        <div class="col">
+          <h2>Why Choose Us for Your Next Adventure</h2>
+          <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud <br> exercitation ullamco laboris.</p>
+        </div>
+      </center>
+    </div>
+  </div>
+  <div class="card-group">
+    <div class="card">
+      <i class="fa-regular fa-money-bill"></i>
+      <div class="card-body">
+        <h5 class="card-title">Local Experts</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-people-group"></i>
+      <div class="card-body">
+        <h5 class="card-title">Safe & Secure</h5>
+        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-circle-check"></i>
+      <div class="card-body">
+        <h5 class="card-title">Best Prices</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+  </div><br><br>
+  <div class="card-group">
+    <div class="card">
+      <i class="fa-solid fa-location-dot"></i>
+      <div class="card-body">
+        <h5 class="card-title">24/7 Support</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-star-sharp"></i>
+      <div class="card-body">
+        <h5 class="card-title">Global Destinations</h5>
+        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+    <div class="card">
+      <i class="fa-solid fa-ear-listen"></i>
+      <div class="card-body">
+        <h5 class="card-title">Premium Experience</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <center>
+          <h2>Check Our Featured Destinations</h2>
+        </center>
+      </div>
+    </div>
+  </div><br><br><br>
+  <div class="container">
+    <div class="row">
+      <div class="col-md">
+        <img class="img-fluid" src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-3.webp" alt="">
+      </div>
+      <div class="col">
+        <div class="card mb-3" style="max-width: 540px;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-7.webp" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card mb-3" style="max-width: 540px;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-11.webp" class="img-fluid rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div><br><br><br>
+  <div class="container">
+    <div class="row">
+      <center>
+        <div class="col">
+          <h2>Check Our Featured Tours</h2>
+        </div>
+      </center>
+    </div>
+  </div><br><br><br>
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/tour-1.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-muted">Last updated 3 mins ago</small>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/tour-2.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-muted">Last updated 3 mins ago</small>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/tour-4.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-muted">Last updated 3 mins ago</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div><br><br><br>
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/tour-5.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-muted">Last updated 3 mins ago</small>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/tour-6.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-muted">Last updated 3 mins ago</small>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/tour-8.webp" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+          </div>
+          <div class="card-footer">
+            <small class="text-muted">Last updated 3 mins ago</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br><br>
+<center>
+  <button type="button" class="btn btn-outline-primary">View All Tours</button>
+</center><br><br><br>
+<div class="container">
+  <div class="row">
+    <center>
+      <div class="col">
+        <h2>What Our Customers Are Saying</h2>
+      </div>
+    </center>
+  </div>
+</div><br><br><br>
+<div class="container">
+  <center>
+    <div class="row">
+      <div class="col-md">
+        <img class="img-fluid" src="https://bootstrapmade.com/content/demo/Tour/assets/img/person/person-m-12.webp" alt="" style="width: 100px;border-radius: 100px;">
+        <h6>Matt Brandon</h6>
+        <p>Freelancer</p>
+      </div>
+      <div class="col-md">
+        <img class="img-fluid" src="https://bootstrapmade.com/content/demo/Tour/assets/img/person/person-m-9.webp" alt="" style="width: 100px;border-radius: 100px;">
+        <h6>Saul Goodman</h6>
+        <p>Ceo & Founder</p>
+      </div>
+      <div class="col-md">
+        <img class="img-fluid" src="https://bootstrapmade.com/content/demo/Tour/assets/img/person/person-f-5.webp" alt="" style="width: 100px;border-radius: 100px;">
+        <h6>Sara Wilsson</h6>
+        <p>Designer</p>
+      </div>
+    </div>
+  </center>
+</div><br><br><br><br><br><br><br><br><br>
+<div class="container">
+  <div class="row">
+    <div class="col">
+      <h1 style="color: rgb(2, 2, 42);font-size: 60px;">Discover Your Next Adventure</h1>
+      <p>Unlock incredible destinations with our specially curated travel <br> packages. From exotic beaches to mountain peaks, your perfect <br> getaway awaits.</p><br><br><br>
+      <button type="button" class="btn btn-primary">EXPLORE NOW</button>
+      <button type="button" class="btn btn-outline-primary">VIEW DEALS</button>
+    </div>
+    <div class="col-md">
+      <img class="img-fluid" src="https://bootstrapmade.com/content/demo/Tour/assets/img/travel/showcase-3.webp" alt="">
+    </div>
+  </div>
+</div><br><br><br>
+<div class="container">
+  <div class="card">
+    <div class="row">
+      <div class="col">
+        <h3>Stay in the Loop</h3><br>
+      <p>Get exclusive travel deals and destination guides delivered to your inbox</p>
+    <center>
+      <form action="">
+        <input type="text" placeholder="Your Email Adress" style="width: 400px;height: 60px;">
+      </form>
+      <p>We protect your privacy. Unsubscribe anytime.</p>
+    </center>
+      </div>
+    </div>
+  </div>
+</div><br><br><br>
+<div class="container">
+  <div class="row">
+    <div class="col">
+      <center>
+        <h2>Why Choose Our Adventures</h2>
+        <p>Experience the difference with our premium travel services</p>
+      </center>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col">
+      <div class="card h-100">
+        <i class="fa-solid fa-location-dot" style="font-size: 60px;width: 400px;"></i>
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Last updated 3 mins ago</small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <i class="fa-solid fa-heart" style="font-size: 60px;width: 400px;"></i>
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Last updated 3 mins ago</small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <i class="fa-solid fa-award" style="font-size: 60px;width: 400px;"></i>
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Last updated 3 mins ago</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><br><br><br><br>
+<div class="very" style="background-color: rgb(29, 29, 29);color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <center>
+          <h4>Join Our Newsletter</h4>
+          <p>Subscribe to our newsletter and receive the latest news about our products and services!</p><br>
+          <form action="">
+            <input type="text" placeholder="" style="width: 500px;background-color: black;color: white;">
+          </form>
+        </center>
+      </div>
+    </div>
+  </div><br><br>
+</div>
+<div class="katta" style="background-color: black;color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <h5>Tour</h5>
+      </div>
+      <div class="col">
+        <h6>Useful Links</h6>
+      </div>
+      <div class="col">
+        <h6>Our Services</h6>
+      </div>
+      <div class="col">
+        <h6>Follow Us</h6>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="very2" style="background-color: black;color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <p>A108 Adam Street</p>
+      </div>
+      <div class="col">
+        <p class="p">Home</p>
+      </div>
+      <div class="col">
+        <p class="p">Web Design</p>
+      </div>
+      <div class="col">
+        <p>Cras fermentum odio eu feugiat lide par</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="very3" style="background-color: black;color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <p>New York, NY 535022</p>
+      </div>
+      <div class="col">
+        <p class="p">About us</p>
+      </div>
+      <div class="col">
+        <p class="p">Web Development</p>
+      </div>
+      <div class="col">
+        <p>naso tierra videa magna derita valies</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="katta2" style="background-color: black;color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <p>Phone: +1 5589 55488 55</p>
+      </div>
+      <div class="col">
+        <p class="p">Services</p>
+      </div>
+      <div class="col">
+        <p class="p">Product Management</p>
+      </div>
+      <div class="col">
+        <i class="fa-brands fa-facebook" style="font-size: 30px;"></i>
+        <i class="fa-brands fa-instagram" style="font-size: 30px;"></i>
+        <i class="fa-brands fa-xbox" style="font-size: 30px;"></i>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="realy" style="background-color: black;color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <p>Email: info@example.com</p>
+      </div>
+      <div class="col">
+        <p class="p">Terms of service</p>
+      </div>
+      <div class="col">
+        <p class="p">Marketing</p>
+      </div>
+      <div class="col">
+
+      </div>
+    </div>
+  </div>
+</div>
+<div class="word" style="background-color: black;color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <hr>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bigg" style="background-color: black;color: white;">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <center>
+          <p>© Copyright MyWebsite All Rights Reserved</p>
+          <p>Designed by BootstrapMade</p>
+        </center>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
